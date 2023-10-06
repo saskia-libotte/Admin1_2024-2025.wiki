@@ -25,6 +25,32 @@
 
 ## Processus
 ---------------------------------------------------------------------------------------------------------------
+
 * ` ps ` : permet d’afficher les processus qui tournent sur le système. <br>
+* ` kill ` : permet de forcer un processus a quitter. <br>
+* ` apt-get install ` : permet d'installer une "application". <br> 
+* ` apt-get update ` : permet de mettre a jour.<br> 
+* ` dpkg ` : permet de voir tout les packages installés. <br>
 
+## Utilitaires réseau
+---------------------------------------------------------------------------------------------------------------
 
+* ` ip addr ` : permet d'afficher les informations de configuration des interfaces de la machine. <br>
+* ` ping ` : permet de déterminer l’accessibilité d’un ordinateur ou d’un appareil au sein du réseau.<br>
+* ` arp ` : permet de manipuler le cache ARP du système. <br>
+* ` route ` : permet d'afficher et manipuler la table de routage du moyau. <br>
+* ` traceroute ` : permet d'étudier les itinéraires des paquets de réseau. <br>
+* ` netstat ` : permet d'analyser et vérifier les connexions réseaux. <br> 
+
+## Connexion à distance et transferts de fichiers
+---------------------------------------------------------------------------------------------------------------
+
+* ` ssh host_name ` : permet d'établiure une connexion avec le protocole ssh a une machine dont host_name est l'ip. <br>
+* ` SCP ou SFTP ` : permet le transfert de fichiers via le protocole ssh. SFTP offre plus de fonctionalités. <br>
+* ` cat ` : permet d'affichier en console le contenu d'un fichier.<br> 
+* ` less` : permet d'affichier en console le contenu d'un fichier.<br> 
+
+## Gestion des services
+---------------------------------------------------------------------------------------------------------------
+* ` systemctl start ssh ` :  permet de démarrer le service ssg. <br>
+* ` service --status-all ` : permet de lister les services démarrés sur la machine. <br>
