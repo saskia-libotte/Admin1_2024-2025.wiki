@@ -1,2 +1,2 @@
 ## RTFM
-* man `< nom de la page >` : permet de consulter la page du manuel.
+* man < nom de la page > : permet de consulter la page du manuel.
