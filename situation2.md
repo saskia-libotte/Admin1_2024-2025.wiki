@@ -5,7 +5,7 @@ Le directeur se plaint de problèmes de connexion ou d'accès aux service de l'e
 * ip addr fonctionne le pc a bien reçu une adresse ip dynamique
 * ping 8.8.8.8 fonctionne 
 * ping www.google.com fonctionne
-* ping www.woodytoys.com ne fonctionne pas
+* ping www.woodytoys.lab ne fonctionne pas
 * ns
 # Description du problème : 
 
