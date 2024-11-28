@@ -1,5 +1,6 @@
 # Identification du problème : 
-Le directeur se plaint de problèmes de connexion ou d'accès aux service de l'entreprise.
+Le directeur se plaint de problèmes de connexion internet ou d'accès aux service de l'entreprise.
+On va donc se mettre sur le pc directeur et faire des tests.
 
 # Collecte des symptomes : 
 Sur le pc direction : 
