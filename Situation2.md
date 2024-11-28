@@ -17,10 +17,10 @@ Sur le pc direction :
 ![image](https://github.com/user-attachments/assets/937be459-d859-40cc-8466-88545150ccfb)
 
 On va donc faire une capture de trace avec wireshark
-
+![image](https://github.com/user-attachments/assets/95ffc5ff-2d18-44b0-b17d-220e408898ad)
 
 # Description du problème : 
-
+Le message `NXDOMAIN` monte que le serveur DNS ne trouve pas de correspondance pour le domaine woodytoys.lab.\
 
 # Proposition de solution : 
 
