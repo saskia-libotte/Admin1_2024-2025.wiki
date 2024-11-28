@@ -21,7 +21,7 @@ On va donc faire une capture de trace avec wireshark avec un filtre sur un `ping
 
 # Description du problème : 
 Le message `NXDOMAIN` montre que le resolver ne trouve pas de correspondance pour le domaine woodytoys.lab .\
-On voit grace à la capture de trace que le resolver n'arrive pas à contacter woodytoys.lab.\
+On voit grace à la capture de trace que le resolver n'arrive pas à contacter woodytoys.lab.
 
 On ira donc dans le fichier de config `etc/bind/named.conf` du résolver pour voir si la zone woodytoys est bien confidurée. 
 
