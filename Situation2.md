@@ -28,9 +28,9 @@ On ira donc dans le fichier de config `etc/bind/named.conf` du résolver pour vo
 # Proposition de solution : 
 Le resolver à l'air de ne pas connaitre l'endroit ou se trouve woodytoys.lab néanmoins celui est bien configuré dans le SOA.\ 
 Il faudra donc faire en sorte que le resolver forward la requêtes au SOA pour que celui réponde au client : 
-![image](https://github.com/user-attachments/assets/681aba4e-a673-44be-be20-77af17f42815)\
+![image](https://github.com/user-attachments/assets/681aba4e-a673-44be-be20-77af17f42815)
 
-Après cela on redemarre le service et on constate que le problème est résolu :\
+Après cela on redemarre le service et on constate que le problème est résolu :
 
 
 
