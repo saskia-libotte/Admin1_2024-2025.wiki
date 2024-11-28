@@ -13,7 +13,11 @@ Le directeur se plaint de problèmes de connexion ou d'accès aux service de l'e
 ![image](https://github.com/user-attachments/assets/e7db0942-3214-4884-8fa8-2553926352c6)
 
 * `nslookup www.woodytoys.lab` renvoit le message SERVFAIL
+![image](https://github.com/user-attachments/assets/0c2b5b6b-0b53-4a23-b422-a0a39b1171ce)
+
+On va faire une capture de trace avec wireshark afin de voir ce qui se passe lorsqu'on ping woodytoys.lab : 
+![image](https://github.com/user-attachments/assets/27e2386e-3406-4006-987f-6acd22756be2)
 
 # Description du problème : 
-
+On constate donc avec le message SERVFAIL et la trace wireshark que le resolver n'arrive pas à resoudre la requêtes. 
 # Proposition de solution : 
