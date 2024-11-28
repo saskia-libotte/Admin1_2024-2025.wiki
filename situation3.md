@@ -21,3 +21,5 @@ On va faire une capture de trace avec wireshark afin de voir ce qui se passe lor
 # Description du problème : 
 On constate donc avec le message SERVFAIL et la trace wireshark que le resolver n'arrive pas à resoudre la requêtes. 
 # Proposition de solution : 
+
+Dans le fichier named.conf on constate qu il n'y a pas de zone pour woosytoys.lab
