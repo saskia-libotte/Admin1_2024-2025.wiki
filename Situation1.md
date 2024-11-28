@@ -15,8 +15,11 @@ On va commencer par faire des tests de bases en lignes de commandes dans le term
 * `ping www.woodytoys.lab` ne fonctionne pas 
 ![image](https://github.com/user-attachments/assets/eb9e4251-c674-4c31-b616-2c88244ed7e2)
 
-
+* `nslookup wwww.google.com ou www.woodytoys.lab` renvoie le message REFUSED
 
 # Description du problème : 
+
+Le message `Temporary failure in name resolution` veut dire qu'il n'arrive pas à traduire le nom de domaine en adresse ip.\
+Le message REFUSED montre que le DNS refuse les requêtes. 
 
 # Proposition de solution : 
