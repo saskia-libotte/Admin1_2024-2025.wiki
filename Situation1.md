@@ -20,7 +20,7 @@ On va commencer par faire des tests de bases en lignes de commandes dans le term
 # Description du problème : 
 
 Le message `"Temporary failure in name resolution"` veut dire qu'il n'arrive pas à traduire le nom de domaine en adresse ip.\
-Le message `"REFUSED"` montre que le DNS refuse les requêtes. \
+Le message `"REFUSED"` montre que le DNS refuse les requêtes.\
 
 On a surêment un problème au niveau de la configuration du serveur DNS car il ne nous permet même pas de faire de requêtes. 
 
