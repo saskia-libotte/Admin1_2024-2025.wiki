@@ -20,7 +20,7 @@ On va commencer par faire des tests de bases en lignes de commandes dans le term
 # Description du problème : 
 
 Le message `"Temporary failure in name resolution"` veut dire qu'il n'arrive pas à traduire le nom de domaine en adresse ip.\
-Le message `"REFUSED"` montre que le DNS refuse les requêtes.\
+Le message `"REFUSED"` montre que le DNS refuse les requêtes.
 
 On a surêment un problème au niveau de la configuration du serveur DNS car il ne nous permet même pas de faire de requêtes. 
 
@@ -28,7 +28,7 @@ On a surêment un problème au niveau de la configuration du serveur DNS car il 
 
 En allant dans le fichier de configuration qui se trouve dans `etc\bind\named.conf` on se rend compte d'un erreur : \
 ![image](https://github.com/user-attachments/assets/dcf1a830-8061-4a86-9e4e-9cb4811f3d90)
-On constate ici que le DNS n'est pas du tout configuré pour ecouter les requêtes de notre réseau. En effet dans allow-recursion on a 192.168.1.0/24 alors que notre plage d'adresses IP privées est 192.168.0.0/24. \
+On constate ici que le DNS n'est pas du tout configuré pour ecouter les requêtes de notre réseau. En effet dans allow-recursion on a 192.168.1.0/24 alors que notre plage d'adresses IP privées est 192.168.0.0/24. 
 
 Après cette modification au redemarre le server DNS et on refait un `ping www.google.com`. Et on constate que cela fonctionne : \
 ![image](https://github.com/user-attachments/assets/8330cae2-2ca5-4498-a490-ddcad4bbb8b5)
