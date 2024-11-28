@@ -11,11 +11,13 @@ On peut voir aussi grace a wireshark que le dhcp donne bien une adresse ip.
 * `ping www.woodytoys.lab` ne fonctionne pas
 * `nslookup www.woodytoys.lab`  renvoit NXDOMAIN
 ![image](https://github.com/user-attachments/assets/308519c6-743c-4c10-a8b9-af0b9652dded) \
-On constate donc que le résolution dns ne fonctionne pas car le domaine ne peut pas être trouvé ou n'existe pas.
+On constate donc que le résolution DNS ne fonctionne pas car le domaine ne peut pas être trouvé ou n'existe pas.
 ![image](https://github.com/user-attachments/assets/deee4c8a-b1fa-4cea-a70b-75cff617b98f)
 
 
 # Description du problème : 
-On constate quand même que le résolveur fonctionne pour le domaine `www.google.com`. 
+On constate quand même que le résolveur fonctionne pour le domaine `www.google.com`. Le problème vient du faire que le DNS n'arrive pas 
 
 # Proposition de solution : 
+Il faut faire en sorte que le résolveur qui ne connait pas woodytoys.lab le delegue au serveur qui le connaisse et qui donc répondra au client.
+
