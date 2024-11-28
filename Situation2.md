@@ -9,9 +9,9 @@ On peut voir aussi grace a wireshark que le dhcp donne bien une adresse ip.
 * `ping 8.8.8.8` fonctionne 
 * `ping www.google.com` fonctionne
 * `ping www.woodytoys.lab` ne fonctionne pas
-* `nslookup www.woodytoys.lab`  
+* `nslookup www.woodytoys.lab`  renvoit NXDOMAIN
 ![image](https://github.com/user-attachments/assets/308519c6-743c-4c10-a8b9-af0b9652dded)
-
+On constate donc que le résolution dns ne fonctionne pas
 # Description du problème : 
 
 # Proposition de solution : 
