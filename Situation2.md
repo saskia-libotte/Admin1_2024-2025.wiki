@@ -16,12 +16,22 @@ Sur le pc direction :
 * `nslookup www.woodytoys.lab`  renvoit NXDOMAIN
 ![image](https://github.com/user-attachments/assets/937be459-d859-40cc-8466-88545150ccfb)
 
-On va donc faire une capture de trace avec wireshark
+On va donc faire une capture de trace avec wireshark avec un filtre sur un `ping www.woodytoys.lab`\
 ![image](https://github.com/user-attachments/assets/95ffc5ff-2d18-44b0-b17d-220e408898ad)
 
 # Description du problème : 
-Le message `NXDOMAIN` monte que le serveur DNS ne trouve pas de correspondance pour le domaine woodytoys.lab.\
+Le message `NXDOMAIN` montre que le resolver ne trouve pas de correspondance pour le domaine woodytoys.lab .\
+On voit grace à la capture de trace que le resolver n'arrive pas à contacter woodytoys.lab.\
+
+On ira donc dans le fichier de config `etc/bind/named.conf` du résolver pour voir si la zone woodytoys est bien confidurée. 
 
 # Proposition de solution : 
+Le resolver à l'air de ne pas connaitre l'endroit ou se trouve woodytoys.lab néanmoins celui est bien configuré dans le SOA.\ 
+Il faudra donc faire en sorte que le resolver forward la requêtes au SOA pour que celui réponde au client : 
+![image](https://github.com/user-attachments/assets/681aba4e-a673-44be-be20-77af17f42815)\
+
+Après cela on redemarre le service et on constate que le problème est résolu :\
+
+
 
 
