@@ -6,10 +6,12 @@ Sur le pc direction :
 * ip addr fonctionne le pc a bien reçu une adresse ip dynamique.
 On peut voir aussi grace a wireshark que le dhcp donne bien une adresse ip.
 ![image](https://github.com/user-attachments/assets/7be8fd54-58d1-4028-b82a-29011e8f9f3a)
-* ping 8.8.8.8 fonctionne 
-* ping www.google.com fonctionne
-* ping www.woodytoys.lab ne fonctionne pas
-* ns
+* `ping 8.8.8.8` fonctionne 
+* `ping www.google.com` fonctionne
+* `ping www.woodytoys.lab` ne fonctionne pas
+* `nslookup www.woodytoys.lab`  
+![image](https://github.com/user-attachments/assets/308519c6-743c-4c10-a8b9-af0b9652dded)
+
 # Description du problème : 
 
 # Proposition de solution : 
